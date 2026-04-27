@@ -1,0 +1,38 @@
+.carreras{
+    display: flex;
+}
+.cuadros{
+    display: flex;
+    height: 200px;
+    border: 1px black solid;
+    width: 45%;
+    margin: 20px 70px;
+}
+.imagen{
+    display: flex;
+    justify-content: right;
+    border: 1px black solid;
+}
+.texto{
+    text-align: center;
+}
+@media(max-width:767px){
+    .carreras{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .cuadros{
+        height: 265px;
+        width: 85%;
+    }
+}
+@media(max-width:800px){
+    .carreras{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .cuadros{
+        height: 265px;
+        width: 85%;
+    }
+}

@@ -1,0 +1,22 @@
+ <div class="fila-1">
+            <section class="row">
+                <section class="col-12 col-md-6 order-2 order-md-1">
+                    <h2 class="titulo text-center text-md-start">Reseña Histórica</h2>
+                </section>
+                <section class="col-12 col-md-6 text-center text-md-end">
+                    <div class="social-bar">
+                        <div class="social-icons">
+                            <a href="" class="icon"> <img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/960px-2021_Facebook_icon.svg.png?_=20220821121039"
+                                    alt=""></a>
+                            <a href="" class="icon"> <img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/0/01/X-Logo-Round-Color.png"
+                                    alt=""></a>
+                            <a href="" class="icon"> <img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png"
+                                    alt=""></a>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </div>

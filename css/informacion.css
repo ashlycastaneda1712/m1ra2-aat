@@ -1,0 +1,77 @@
+.fila {
+    display: flex;
+    width: 100%;
+    color: white;
+    text-align: center;
+    padding: 50px;
+    height: 400px;
+}
+
+.azul {
+    background-color: rgba(10, 56, 154, 0.838);
+    width: 33.3%;
+}
+
+.negro {
+    background-color: rgba(81, 78, 78, 0.724);
+    width: 33.3%;
+}
+
+.gris {
+    background-color: rgba(107, 107, 127, 0.718);
+    width: 33.3%;
+}
+
+.contenedor-noticias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    padding: 50px;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+}
+.imagen-placeholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.img{
+    width: 100%;
+    border: 1px black solid;
+}
+.boton-leer {
+    background-color: #800000;
+    color: white;
+    padding: 6px 60px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 10px;
+}
+@media(max-width: 800px){
+    .fila{
+        display: grid;
+        grid-template-columns: 1fr;
+        height: 1200px;
+    }
+    .azul{
+        width: 100%;
+        height: 350px;
+    }
+    .negro{
+        width: 100%;
+        height: 350px;
+    }
+    .gris{
+        width: 100%;
+        height: 350px;
+    }
+    .contenedor-noticias{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
