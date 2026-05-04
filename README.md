@@ -6,7 +6,6 @@ Este proyecto consiste en el desarrollo de un sitio web informativo para la **EF
 <p align="center">
   <img src="https://intecap.edu.gt/wp-content/uploads/2023/12/Logo-INTECAP-2023-300x135.png" alt="Logo EFPEM" width="200">
   <br>
-  <em>Escuela de Formación de Profesores de Enseñanza Media (EFPEM) - USAC</em>
 </p>
 
 ## Tecnologías Utilizadas
@@ -24,11 +23,3 @@ Este proyecto consiste en el desarrollo de un sitio web informativo para la **EF
 2. **Carreras:** Listado detallado de Profesorados, Licenciaturas y Maestrías organizados en una cuadrícula adaptable.
 3. **Información para Estudiantes:** Sección dedicada a programas académicos actuales y noticias de interés.
 4. **Ubicación:** Mapa de instalaciones y galería de imágenes de la sede.
-
-## Requerimientos Técnicos Cumplidos
-* **Responsive Design:** Cuando el ancho es menor a **768px**, el menú se oculta bajo un icono de hamburguesa y los elementos de contenido se alinean en una sola columna.
-* **Consistencia Visual:** Uso de logotipos institucionales (USAC/EFPEM) y paleta de colores oficial.
-* **Interactividad:** Menús desplegables y botones de información funcional.
-
----
-© 2026 Ashly Angelique Castañeda Hernández - Carnet: 2026-002175
