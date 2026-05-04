@@ -1,13 +1,13 @@
 # M1 RA2 - AAT: Sitio Web EFPEM
 
+## Descripción del Proyecto
+Este proyecto consiste en el desarrollo de un sitio web informativo para la **EFPEM de la Universidad de San Carlos de Guatemala**. El sitio ha sido diseñado siguiendo estándares de **Diseño Responsivo (Responsive Design)** para garantizar una visualización óptima tanto en monitores de escritorio como en dispositivos móviles.
+
 <p align="center">
-  <img src="https://www.efpem.usac.edu.gt/images/logo_efpem.png" alt="Logo EFPEM" width="200">
+  <img src="https://intecap.edu.gt/wp-content/uploads/2023/12/Logo-INTECAP-2023-300x135.png" alt="Logo EFPEM" width="200">
   <br>
   <em>Escuela de Formación de Profesores de Enseñanza Media (EFPEM) - USAC</em>
 </p>
-
-## Descripción del Proyecto
-Este proyecto consiste en el desarrollo de un sitio web informativo para la **EFPEM de la Universidad de San Carlos de Guatemala**. El sitio ha sido diseñado siguiendo estándares de **Diseño Responsivo (Responsive Design)** para garantizar una visualización óptima tanto en monitores de escritorio como en dispositivos móviles.
 
 ## Tecnologías Utilizadas
 
